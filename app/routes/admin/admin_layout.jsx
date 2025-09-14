@@ -1,10 +1,15 @@
-import { Outlet } from "react-router";
+import { Outlet } from "react-router"
 
-export default function AdminLayout() {
+const admin_layout = () => {
   return (
-    <div className="admin-layout">
-      <h1>Admin Panel</h1>
-      <Outlet /> {/* nested pages render here */}
+    <div className='admin-layout'>
+      MobileSidebar
+      <aside className="w-full max-w-[270x] hidden lg:block">SideBar</aside>
+      <aside classname ="children">
+        <Outlet/>
+      </aside>
     </div>
-  );
+  )
 }
+
+export default admin_layout

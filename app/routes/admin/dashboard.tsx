@@ -1,3 +1,12 @@
-export default function Dashboard() {
-  return <h2>Dashboard Page</h2>;
+import { Outlet } from "react-router"
+
+
+const dashboard = () => {
+  return (
+    <div>dashboard
+      <Outlet/>
+    </div>
+  )
 }
+
+export default dashboard
